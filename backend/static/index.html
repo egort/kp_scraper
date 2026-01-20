@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KP Catalog - Aleksandar Byte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span style="color:white">KP</span>Scraper
+            </div>
+            
+            <div class="filter-section">
+                <h3>Виды</h3>
+                <select class="filter-select" id="mainCategorySelect">
+                    <option value="">Все виды</option>
+                </select>
+                
+                <h3>Типы</h3>
+                <select class="filter-select" id="subCategorySelect">
+                    <option value="">Все типы</option>
+                </select>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" class="search-input" id="searchInput" placeholder="Поиск товаров...">
+                </div>
+                
+                <div class="controls">
+                    <select class="lang-select" id="langSelect">
+                        <option value="original">Оригинал</option>
+                        <option value="ru">Русский</option>
+                        <option value="en">English</option>
+                    </select>
+                    
+                    <select class="limit-select" id="limitSelect">
+                        <option value="20">20 на стр.</option>
+                        <option value="30">30 на стр.</option>
+                        <option value="60">60 на стр.</option>
+                        <option value="100">100 на стр.</option>
+                    </select>
+                    
+                    <select class="sort-select" id="sortSelect">
+                        <option value="date_desc">Новые объявления</option>
+                        <option value="price_asc">Сначала дешевые</option>
+                        <option value="price_desc">Сначала дорогие</option>
+                    </select>
+                    
+                    <button class="btn btn-primary" id="refreshBtn">
+                        <span id="refreshIcon">↻</span> Обновить
+                    </button>
+                </div>
+            </header>
+
+            <div class="ads-grid" id="adsGrid">
+                <!-- Ads injected here -->
+            </div>
+
+            <footer class="pagination">
+                <button class="btn" id="prevPage" disabled>← Назад</button>
+                <span id="pageInfo" style="color: var(--text-secondary)">Стр. 1</span>
+                <button class="btn" id="nextPage">Вперед →</button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
