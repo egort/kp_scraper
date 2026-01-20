@@ -2,6 +2,8 @@
 
 Tool for scraping and cataloging all ads from a specific seller on kupujemprodajem.com. Useful when a seller has many listings - creates a local catalog with filtering, search, and multilingual support.
 
+![Catalog Interface](catalogue.png)
+
 ## Features
 
 - 📦 Import data from JSON
